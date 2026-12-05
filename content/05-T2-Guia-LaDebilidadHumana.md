@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 5
 unidad: "La debilidad humana"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[04.T2.Guia.ElOrdenDeLosAmores|Tema 4. El orden de los amores]]"
-siguiente: "[[06.T2.Guia.ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]]"
+anterior: "[[04-T2-Guia-ElOrdenDeLosAmores|Tema 4. El orden de los amores]]"
+siguiente: "[[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -85,6 +85,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **b)** Así las esquematiza la tradición cristiana.
 
 > [!conexiones] Conexiones
-> - [[04.T2.Guia.ElOrdenDeLosAmores|Tema 4. El orden de los amores]] explicó el juicio de la conciencia que la debilidad desobedece.
-> - [[06.T2.Guia.ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] muestra cómo la fidelidad a la conciencia y el arrepentimiento protegen la libertad interior.
-> - [[11.T2.Guia.ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] trata de nuevo la debilidad ante el compromiso con Dios (el joven rico).
+> - [[04-T2-Guia-ElOrdenDeLosAmores|Tema 4. El orden de los amores]] explicó el juicio de la conciencia que la debilidad desobedece.
+> - [[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] muestra cómo la fidelidad a la conciencia y el arrepentimiento protegen la libertad interior.
+> - [[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] trata de nuevo la debilidad ante el compromiso con Dios (el joven rico).

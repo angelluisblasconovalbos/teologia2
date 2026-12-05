@@ -5,7 +5,7 @@ asignatura: Teología 2
 tema: 2
 unidad: "¿Qué es y qué no es la moral?"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-siguiente: "[[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]]"
+siguiente: "[[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -86,5 +86,5 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **b)** Las instrucciones completan y perfeccionan el conocimiento que podemos alcanzar por nuestra cuenta.
 
 > [!conexiones] Conexiones
-> - [[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] desarrolla qué significa vivir «como corresponde a un hombre»: la inteligencia que abre a bienes y deberes.
-> - [[14.T2.Guia.ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] cierra el libro volviendo a esta definición: la moral cristiana como «el arte de vivir en Cristo».
+> - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] desarrolla qué significa vivir «como corresponde a un hombre»: la inteligencia que abre a bienes y deberes.
+> - [[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] cierra el libro volviendo a esta definición: la moral cristiana como «el arte de vivir en Cristo».

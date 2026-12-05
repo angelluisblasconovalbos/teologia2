@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 7
 unidad: "Administrador, pero no dueño"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[06.T2.Guia.ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]]"
-siguiente: "[[08.T2.Guia.AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]]"
+anterior: "[[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]]"
+siguiente: "[[08-T2-Guia-AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -85,6 +85,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **a)** Hace muy tenue la relación del propietario con la empresa.
 
 > [!conexiones] Conexiones
-> - [[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó al hombre como «administrador del mundo».
-> - [[06.T2.Guia.ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] explicó los talentos como concentraciones de poder; la riqueza es uno de ellos.
-> - [[10.T2.Guia.LasRaicesDelHombre|Tema 10. Las raíces del hombre]] amplía la reflexión a la sociedad: bien común, autoridad y subsidiariedad.
+> - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó al hombre como «administrador del mundo».
+> - [[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] explicó los talentos como concentraciones de poder; la riqueza es uno de ellos.
+> - [[10-T2-Guia-LasRaicesDelHombre|Tema 10. Las raíces del hombre]] amplía la reflexión a la sociedad: bien común, autoridad y subsidiariedad.

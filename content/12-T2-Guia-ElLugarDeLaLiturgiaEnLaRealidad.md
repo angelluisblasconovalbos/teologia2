@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 12
 unidad: "El lugar de la Liturgia en la realidad"
 lectura: "Joseph Ratzinger, El espíritu de la liturgia. Una introducción"
-anterior: "[[11.T2.Guia.ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]]"
-siguiente: "[[13.T2.Guia.ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]]"
+anterior: "[[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]]"
+siguiente: "[[13-T2-Guia-ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -84,5 +84,5 @@ Guía de estudio para la lectura de: Joseph Ratzinger, *El espíritu de la litur
 > > 4. **c)** *Adversus haereses* IV, 20, 7.
 
 > [!conexiones] Conexiones
-> - [[11.T2.Guia.ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] trató el amor a Dios sobre todas las cosas; este texto muestra su forma pública: el culto.
-> - [[13.T2.Guia.ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]] presenta los sacramentos, en especial la Eucaristía, como culto de la Iglesia.
+> - [[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] trató el amor a Dios sobre todas las cosas; este texto muestra su forma pública: el culto.
+> - [[13-T2-Guia-ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]] presenta los sacramentos, en especial la Eucaristía, como culto de la Iglesia.

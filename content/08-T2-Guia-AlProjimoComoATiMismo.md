@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 8
 unidad: "Al prójimo como a ti mismo"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[07.T2.Guia.AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]]"
-siguiente: "[[09.T2.Guia.TransmitirLaVida|Tema 9. Transmitir la vida]]"
+anterior: "[[07-T2-Guia-AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]]"
+siguiente: "[[09-T2-Guia-TransmitirLaVida|Tema 9. Transmitir la vida]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -84,6 +84,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **b)** Lo que se hace con el prójimo se hace con Cristo.
 
 > [!conexiones] Conexiones
-> - [[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó el amor al prójimo «como a ti mismo» como segundo tipo de deberes.
-> - [[09.T2.Guia.TransmitirLaVida|Tema 9. Transmitir la vida]] trata el matrimonio y la familia, la relación más próxima.
-> - [[14.T2.Guia.ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] presenta la caridad como amor «como Él mismo amó».
+> - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó el amor al prójimo «como a ti mismo» como segundo tipo de deberes.
+> - [[09-T2-Guia-TransmitirLaVida|Tema 9. Transmitir la vida]] trata el matrimonio y la familia, la relación más próxima.
+> - [[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] presenta la caridad como amor «como Él mismo amó».

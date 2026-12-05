@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 13
 unidad: "El Cuerpo de Cristo"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[12.T2.Guia.ElLugarDeLaLiturgiaEnLaRealidad|Tema 12. El lugar de la Liturgia en la realidad]]"
-siguiente: "[[14.T2.Guia.ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]]"
+anterior: "[[12-T2-Guia-ElLugarDeLaLiturgiaEnLaRealidad|Tema 12. El lugar de la Liturgia en la realidad]]"
+siguiente: "[[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -84,7 +84,7 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **a)** Lo realiza el obispo con la imposición de las manos.
 
 > [!conexiones] Conexiones
-> - [[09.T2.Guia.TransmitirLaVida|Tema 9. Transmitir la vida]] trató el matrimonio desde la moral natural; aquí aparece como sacramento.
-> - [[12.T2.Guia.ElLugarDeLaLiturgiaEnLaRealidad|Tema 12. El lugar de la Liturgia en la realidad]] mostró la esencia del culto; aquí se concreta en los sacramentos de la Iglesia.
-> - [[14.T2.Guia.ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] explica la obra del Espíritu de Cristo en el cristiano: la gracia y las bienaventuranzas.
+> - [[09-T2-Guia-TransmitirLaVida|Tema 9. Transmitir la vida]] trató el matrimonio desde la moral natural; aquí aparece como sacramento.
+> - [[12-T2-Guia-ElLugarDeLaLiturgiaEnLaRealidad|Tema 12. El lugar de la Liturgia en la realidad]] mostró la esencia del culto; aquí se concreta en los sacramentos de la Iglesia.
+> - [[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] explica la obra del Espíritu de Cristo en el cristiano: la gracia y las bienaventuranzas.
 > - *Semejantes a Dios* (cap. 3, «La Iglesia, cuerpo de Cristo») trata el mismo tema desde la teología espiritual, como el lugar de la santidad.

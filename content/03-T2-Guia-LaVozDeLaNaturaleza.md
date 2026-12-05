@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 3
 unidad: "La voz de la naturaleza"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[02.T2.Guia.QueEsYQueNoEsLaMoral|Tema 2. ¿Qué es y qué no es la moral?]]"
-siguiente: "[[04.T2.Guia.ElOrdenDeLosAmores|Tema 4. El orden de los amores]]"
+anterior: "[[02-T2-Guia-QueEsYQueNoEsLaMoral|Tema 2. ¿Qué es y qué no es la moral?]]"
+siguiente: "[[04-T2-Guia-ElOrdenDeLosAmores|Tema 4. El orden de los amores]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -85,7 +85,7 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **c)** Es adorar a un sucedáneo de Dios.
 
 > [!conexiones] Conexiones
-> - [[04.T2.Guia.ElOrdenDeLosAmores|Tema 4. El orden de los amores]] muestra cómo se conjugan bienes y deberes y cómo la conciencia decide qué tiene prioridad.
-> - [[07.T2.Guia.AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]] desarrolla el deber hacia las cosas («administrador, pero no dueño»).
-> - [[08.T2.Guia.AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]] desarrolla el deber hacia las personas.
-> - [[11.T2.Guia.ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] desarrolla el deber hacia Dios.
+> - [[04-T2-Guia-ElOrdenDeLosAmores|Tema 4. El orden de los amores]] muestra cómo se conjugan bienes y deberes y cómo la conciencia decide qué tiene prioridad.
+> - [[07-T2-Guia-AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]] desarrolla el deber hacia las cosas («administrador, pero no dueño»).
+> - [[08-T2-Guia-AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]] desarrolla el deber hacia las personas.
+> - [[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] desarrolla el deber hacia Dios.

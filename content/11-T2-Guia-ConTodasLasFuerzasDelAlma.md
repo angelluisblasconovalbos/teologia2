@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 11
 unidad: "Con todas las fuerzas del alma"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[10.T2.Guia.LasRaicesDelHombre|Tema 10. Las raíces del hombre]]"
-siguiente: "[[12.T2.Guia.ElLugarDeLaLiturgiaEnLaRealidad|Tema 12. El lugar de la Liturgia en la realidad]]"
+anterior: "[[10-T2-Guia-LasRaicesDelHombre|Tema 10. Las raíces del hombre]]"
+siguiente: "[[12-T2-Guia-ElLugarDeLaLiturgiaEnLaRealidad|Tema 12. El lugar de la Liturgia en la realidad]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -84,7 +84,7 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **b)** A Dios no se le puede comprender ni seguir sin la costumbre de hacer oración mental.
 
 > [!conexiones] Conexiones
-> - [[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó el amor a Dios como primer tipo de deberes.
-> - [[04.T2.Guia.ElOrdenDeLosAmores|Tema 4. El orden de los amores]] definió la conciencia; aquí se descubre a Dios detrás de ella.
-> - [[14.T2.Guia.ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] matiza este capítulo: el trato con Dios es un trato de hijos.
+> - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó el amor a Dios como primer tipo de deberes.
+> - [[04-T2-Guia-ElOrdenDeLosAmores|Tema 4. El orden de los amores]] definió la conciencia; aquí se descubre a Dios detrás de ella.
+> - [[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] matiza este capítulo: el trato con Dios es un trato de hijos.
 > - *Semejantes a Dios* (cap. 6) trata la oración y los medios de la vida espiritual; aquí aparece como condición para madurar en el amor a Dios.

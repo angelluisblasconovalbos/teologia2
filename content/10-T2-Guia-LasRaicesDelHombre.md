@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 10
 unidad: "Las raíces del hombre"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[09.T2.Guia.TransmitirLaVida|Tema 9. Transmitir la vida]]"
-siguiente: "[[11.T2.Guia.ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]]"
+anterior: "[[09-T2-Guia-TransmitirLaVida|Tema 9. Transmitir la vida]]"
+siguiente: "[[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -84,6 +84,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **a)** El social pide asumir las cargas del bien común.
 
 > [!conexiones] Conexiones
-> - [[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó el paso del egoísmo infantil al sentido del deber, que aquí se aplica a la sociedad.
-> - [[07.T2.Guia.AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]] analizó la economía y el dinero, parte del bien común material.
-> - [[09.T2.Guia.TransmitirLaVida|Tema 9. Transmitir la vida]] presentó la familia, primera raíz del hombre.
+> - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó el paso del egoísmo infantil al sentido del deber, que aquí se aplica a la sociedad.
+> - [[07-T2-Guia-AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]] analizó la economía y el dinero, parte del bien común material.
+> - [[09-T2-Guia-TransmitirLaVida|Tema 9. Transmitir la vida]] presentó la familia, primera raíz del hombre.

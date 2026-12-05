@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 6
 unidad: "El horizonte de la libertad"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[05.T2.Guia.LaDebilidadHumana|Tema 5. La debilidad humana]]"
-siguiente: "[[07.T2.Guia.AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]]"
+anterior: "[[05-T2-Guia-LaDebilidadHumana|Tema 5. La debilidad humana]]"
+siguiente: "[[07-T2-Guia-AdministradorPeroNoDueno|Tema 7. Administrador, pero no dueño]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -86,7 +86,7 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **c)** Cuando el amor es verdadero, el sacrificio no duele.
 
 > [!conexiones] Conexiones
-> - [[04.T2.Guia.ElOrdenDeLosAmores|Tema 4. El orden de los amores]] definió la conciencia cuya fidelidad está aquí en juego.
-> - [[05.T2.Guia.LaDebilidadHumana|Tema 5. La debilidad humana]] describió la debilidad, segundo obstáculo de la libertad interior.
-> - [[09.T2.Guia.TransmitirLaVida|Tema 9. Transmitir la vida]] trata el matrimonio, una de las grandes elecciones que cambian el marco de la libertad.
+> - [[04-T2-Guia-ElOrdenDeLosAmores|Tema 4. El orden de los amores]] definió la conciencia cuya fidelidad está aquí en juego.
+> - [[05-T2-Guia-LaDebilidadHumana|Tema 5. La debilidad humana]] describió la debilidad, segundo obstáculo de la libertad interior.
+> - [[09-T2-Guia-TransmitirLaVida|Tema 9. Transmitir la vida]] trata el matrimonio, una de las grandes elecciones que cambian el marco de la libertad.
 > - *Semejantes a Dios* (cap. 5) habla de la libertad «para amar» como respuesta a la gracia; este capítulo lo prepara desde la experiencia humana.

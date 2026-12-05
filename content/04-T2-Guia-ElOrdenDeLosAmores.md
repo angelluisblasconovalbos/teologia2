@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 4
 unidad: "El orden de los amores"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]]"
-siguiente: "[[05.T2.Guia.LaDebilidadHumana|Tema 5. La debilidad humana]]"
+anterior: "[[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]]"
+siguiente: "[[05-T2-Guia-LaDebilidadHumana|Tema 5. La debilidad humana]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -84,6 +84,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **a)** La moral no consiste simplemente en evitar el mal.
 
 > [!conexiones] Conexiones
-> - [[03.T2.Guia.LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó las dos voces de la naturaleza que aquí se conjugan.
-> - [[05.T2.Guia.LaDebilidadHumana|Tema 5. La debilidad humana]] estudia lo que impide seguir la conciencia: la debilidad.
-> - [[06.T2.Guia.ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] muestra cómo la fidelidad a la conciencia hace crecer las virtudes y la libertad interior.
+> - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] presentó las dos voces de la naturaleza que aquí se conjugan.
+> - [[05-T2-Guia-LaDebilidadHumana|Tema 5. La debilidad humana]] estudia lo que impide seguir la conciencia: la debilidad.
+> - [[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] muestra cómo la fidelidad a la conciencia hace crecer las virtudes y la libertad interior.

@@ -5,8 +5,8 @@ asignatura: Teología 2
 tema: 9
 unidad: "Transmitir la vida"
 lectura: "Juan Luis Lorda, Moral. El arte de vivir"
-anterior: "[[08.T2.Guia.AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]]"
-siguiente: "[[10.T2.Guia.LasRaicesDelHombre|Tema 10. Las raíces del hombre]]"
+anterior: "[[08-T2-Guia-AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]]"
+siguiente: "[[10-T2-Guia-LasRaicesDelHombre|Tema 10. Las raíces del hombre]]"
 idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
@@ -86,7 +86,7 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **c)** El sacrificio, además, hace crecer y mejora el amor.
 
 > [!conexiones] Conexiones
-> - [[08.T2.Guia.AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]] trató los deberes con los más próximos y anunció este capítulo.
-> - [[10.T2.Guia.LasRaicesDelHombre|Tema 10. Las raíces del hombre]] continúa con la familia como raíz del hombre.
-> - [[13.T2.Guia.ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]] presenta el matrimonio como sacramento: una unión dentro del Cuerpo de Cristo.
+> - [[08-T2-Guia-AlProjimoComoATiMismo|Tema 8. Al prójimo como a ti mismo]] trató los deberes con los más próximos y anunció este capítulo.
+> - [[10-T2-Guia-LasRaicesDelHombre|Tema 10. Las raíces del hombre]] continúa con la familia como raíz del hombre.
+> - [[13-T2-Guia-ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]] presenta el matrimonio como sacramento: una unión dentro del Cuerpo de Cristo.
 > - *Creados a su imagen* (cap. 3) presenta la comunión de varón y mujer como imagen de la comunión trinitaria, desde Juan Pablo II; aquí el enfoque es moral y parte de la naturaleza.
