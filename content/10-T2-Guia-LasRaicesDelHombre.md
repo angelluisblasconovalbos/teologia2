@@ -1,5 +1,5 @@
 ---
-title: "Tema 10. Las raíces del hombre — Guía de estudio"
+title: "Tema 10. Las raíces del hombre"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 10
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 10. Las raíces del hombre
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «Las raíces del hombre».
 

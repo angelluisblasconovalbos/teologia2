@@ -1,5 +1,5 @@
 ---
-title: "Tema 12. El lugar de la Liturgia en la realidad — Guía de estudio"
+title: "Tema 12. El lugar de la Liturgia en la realidad"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 12
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 12. El lugar de la Liturgia en la realidad
 
 Guía de estudio para la lectura de: Joseph Ratzinger, *El espíritu de la liturgia. Una introducción*, cap. «El lugar de la Liturgia en la realidad».
 

@@ -6,8 +6,6 @@ lectura: "Juan Luis Lorda, Moral. El arte de vivir; tema 12: Joseph Ratzinger, E
 idioma: es
 ---
 
-# Teología 2 — Guías de estudio
-
 Estas guías acompañan la lectura de cada tema del libro *Moral. El arte de vivir*, de Juan Luis Lorda. El tema 12 es un texto de Joseph Ratzinger, de *El espíritu de la liturgia*. Las guías no incluyen el texto del libro: tenlo a mano mientras trabajas.
 
 ## Cómo usar cada guía

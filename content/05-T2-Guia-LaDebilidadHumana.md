@@ -1,5 +1,5 @@
 ---
-title: "Tema 5. La debilidad humana — Guía de estudio"
+title: "Tema 5. La debilidad humana"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 5
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 5. La debilidad humana
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «La debilidad humana».
 

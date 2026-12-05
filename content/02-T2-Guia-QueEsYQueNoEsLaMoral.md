@@ -1,5 +1,5 @@
 ---
-title: "Tema 2. ¿Qué es y qué no es la moral? — Guía de estudio"
+title: "Tema 2. ¿Qué es y qué no es la moral?"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 2
@@ -10,8 +10,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 2. ¿Qué es y qué no es la moral?
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «¿Qué es y qué no es la moral?».
 

@@ -1,5 +1,5 @@
 ---
-title: "Tema 3. La voz de la naturaleza — Guía de estudio"
+title: "Tema 3. La voz de la naturaleza"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 3
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 3. La voz de la naturaleza
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «La voz de la naturaleza».
 

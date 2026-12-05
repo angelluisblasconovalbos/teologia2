@@ -1,5 +1,5 @@
 ---
-title: "Tema 4. El orden de los amores — Guía de estudio"
+title: "Tema 4. El orden de los amores"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 4
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 4. El orden de los amores
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «El orden de los amores».
 

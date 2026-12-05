@@ -1,5 +1,5 @@
 ---
-title: "Tema 13. El Cuerpo de Cristo — Guía de estudio"
+title: "Tema 13. El Cuerpo de Cristo"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 13
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 13. El Cuerpo de Cristo
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «El Cuerpo de Cristo».
 

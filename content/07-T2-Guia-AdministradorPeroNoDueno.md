@@ -1,5 +1,5 @@
 ---
-title: "Tema 7. Administrador, pero no dueño — Guía de estudio"
+title: "Tema 7. Administrador, pero no dueño"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 7
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 7. Administrador, pero no dueño
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «Administrador, pero no dueño».
 

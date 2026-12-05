@@ -1,5 +1,5 @@
 ---
-title: "Tema 6. El horizonte de la libertad — Guía de estudio"
+title: "Tema 6. El horizonte de la libertad"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 6
@@ -11,8 +11,6 @@ idioma: es
 convenciones:
   - "Todo el contenido de esta guía es aporte del docente. No incluye el texto del libro."
 ---
-
-# Tema 6. El horizonte de la libertad
 
 Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*, cap. «El horizonte de la libertad».
 
