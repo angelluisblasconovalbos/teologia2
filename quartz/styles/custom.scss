@@ -1,0 +1,112 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+
+/* =======================================================
+   Callouts pedagógicos
+   Docencia universitaria
+   Para quartz: quartz/styles/custom.scss
+   ======================================================= */
+
+/* OBJETIVOS */
+
+.callout[data-callout="objetivos"] {
+  border-left: 5px solid #4caf50;
+  background-color: rgba(76, 175, 80, 0.12);
+}
+
+.callout[data-callout="objetivos"] .callout-title {
+  color: #81c784;
+  font-weight: 700;
+}
+
+
+/* PREGUNTA */
+
+.callout[data-callout="pregunta"] {
+  border-left: 5px solid #2196f3;
+  background-color: rgba(33, 150, 243, 0.12);
+}
+
+.callout[data-callout="pregunta"] .callout-title {
+  color: #64b5f6;
+  font-weight: 700;
+}
+
+
+/* CONCEPTOS */
+
+.callout[data-callout="conceptos"] {
+  border-left: 5px solid #009688;
+  background-color: rgba(0, 150, 136, 0.12);
+}
+
+.callout[data-callout="conceptos"] .callout-title {
+  color: #4db6ac;
+  font-weight: 700;
+}
+
+
+/* RESUMEN */
+
+.callout[data-callout="resumen"] {
+  border-left: 5px solid #9c27b0;
+  background-color: rgba(156, 39, 176, 0.12);
+}
+
+.callout[data-callout="resumen"] .callout-title {
+  color: #ce93d8;
+  font-weight: 700;
+}
+
+
+/* ERRORES FRECUENTES */
+
+.callout[data-callout="errores"] {
+  border-left: 5px solid #e65100;
+  background-color: rgba(230, 81, 0, 0.12);
+}
+
+.callout[data-callout="errores"] .callout-title {
+  color: #ffb74d;
+  font-weight: 700;
+}
+
+
+/* AUTOEVALUACIÓN */
+
+.callout[data-callout="autoevaluacion"] {
+  border-left: 5px solid #3f51b5;
+  background-color: rgba(63, 81, 181, 0.12);
+}
+
+.callout[data-callout="autoevaluacion"] .callout-title {
+  color: #9fa8da;
+  font-weight: 700;
+}
+
+
+/* SOLUCIONES */
+
+.callout[data-callout="soluciones"] {
+  border-left: 5px solid #607d8b;
+  background-color: rgba(96, 125, 139, 0.12);
+}
+
+.callout[data-callout="soluciones"] .callout-title {
+  color: #b0bec5;
+  font-weight: 700;
+}
+
+
+/* CONEXIONES */
+
+.callout[data-callout="conexiones"] {
+  border-left: 5px solid #8d6e63;
+  background-color: rgba(141, 110, 99, 0.12);
+}
+
+.callout[data-callout="conexiones"] .callout-title {
+  color: #bcaaa4;
+  font-weight: 700;
+}

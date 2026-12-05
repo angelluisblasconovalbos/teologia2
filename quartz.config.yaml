@@ -1,0 +1,5 @@
+extends: default
+configuration:
+  pageTitle: Teología 2
+  locale: es-ES
+  baseUrl: angelluisblasconovalbos.github.io/teologia2
